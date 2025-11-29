@@ -1,0 +1,12 @@
+app = "supabase-ipv4-proxy"
+primary_region = "cdg"
+
+[build]
+
+[[services]]
+  protocol = "tcp"
+  internal_port = 5432
+
+  [[services.ports]]
+    port = 5432
+
